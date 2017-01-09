@@ -1,1 +1,1 @@
-Welcome to the 2017_10th_templater wiki!
+![](https://s30.postimg.org/jv6tbpcmp/Kakao_Talk_20170109_001146425.jpg)
